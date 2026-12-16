@@ -50,7 +50,7 @@ Each attack has about 28 files, so these per-attack numbers are noisy. The SSL-A
 
 ## How it works
 
-![Pipeline architecture: input, processing, analysis, decision, and output layers](images/pipeline.png)
+![Pipeline architecture: input, processing, analysis, decision, and output layers](images/pipeline.jpeg)
 
 **Status key (from the architecture figure):**
 
