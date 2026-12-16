@@ -257,8 +257,5 @@ tests/                  unit tests
 
 ---
 
-<div align="center">
 
-**Built by [Bhavana Sreenivasan](https://github.com/bhavana-sreenivasan)**
 
-</div>
